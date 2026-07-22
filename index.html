@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Floating Elements -->
+        <div class="floating-element sphere" id="sphere1"></div>
+        <div class="floating-element cube" id="cube1"></div>
+        <div class="floating-element sphere" id="sphere2"></div>
+        <div class="floating-element cube" id="cube2"></div>
+
+        <!-- Glass Card -->
+        <div class="glass-card">
+            <div class="card-header">
+                <h2>TO DO <span class="highlight">LIST</span></h2>
+            </div>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Add a task..." maxlength="40">
+                <button onclick="addTask()">+</button>
+            </div>
+            <div id="taskList"></div> <!-- Change: Ul ki jagah div taake cards ban sakein -->
+            <p id="counter">0 / 20 Tasks</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
